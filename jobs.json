@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T18:10:53.452830",
+  "last_updated": "2026-11-29T00:19:31.317465",
   "users": {
     "adityaappikatla@gmail.com": {
       "approved": true,
@@ -78,12 +78,6 @@
       "domain": "VLSI",
       "title": "ASIC Digital Design, Sr Staff Engineer",
       "url": "https://www.adzuna.in/details/5975997694?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Meta",
-      "domain": "VLSI",
-      "title": "ASIC Engineer, Physical Design CAD",
-      "url": "https://www.adzuna.in/details/5945383261?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Qualcomm",
@@ -212,6 +206,12 @@
       "url": "https://www.adzuna.in/details/5949111456?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "SiFive",
+      "domain": "Software",
+      "title": "Engineer II, PPA Analytics & CAD",
+      "url": "https://www.adzuna.in/details/5955808692?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "Broadcom",
       "domain": "VLSI",
       "title": "ASIC Verification Engineer",
@@ -312,6 +312,12 @@
       "domain": "VLSI",
       "title": "Associate Talent Acquisition Partner",
       "url": "https://www.adzuna.in/details/5947747351?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "SiFive",
+      "domain": "Software",
+      "title": "Staff CPU Design Verification Engineer",
+      "url": "https://www.adzuna.in/details/5968979490?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Qualcomm",
@@ -530,6 +536,12 @@
       "url": "https://www.adzuna.in/details/5947929320?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Qualcomm",
+      "domain": "Software",
+      "title": "RISCV CPU Design Verification Staff Engineer",
+      "url": "https://www.adzuna.in/details/5950495896?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "DECCANX",
       "domain": "VLSI",
       "title": "Design Verification Engineer",
@@ -636,12 +648,6 @@
       "domain": "VLSI",
       "title": "Physical Design Distinguished Engineer",
       "url": "https://www.adzuna.in/details/5978298971?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Intel",
-      "domain": "VLSI",
-      "title": "Physical Design Automation Engineer",
-      "url": "https://www.adzuna.in/details/5945914390?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Google",
@@ -935,7 +941,13 @@
       "company": "Amazon",
       "domain": "Software",
       "title": "Software Development Engineer - Connectivity, Emerging Device Software",
-      "url": "https://www.adzuna.in/details/5945380238?utm_medium=api&utm_source=1f93aaf4"
+      "url": "https://www.adzuna.in/details/5947075398?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Baker Hughes",
+      "domain": "Software",
+      "title": "Engineer 1, Research and Technology Development - Electrical",
+      "url": "https://www.adzuna.in/details/5947079700?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Cadence Systems",
@@ -974,12 +986,6 @@
       "url": "https://www.adzuna.in/details/5961882862?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Palo Alto Networks",
-      "domain": "Software",
-      "title": "Sr Staff Engineer Software, Network Driver & Platform (NGFW) - NetSec",
-      "url": "https://www.adzuna.in/details/5945929765?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Amazon",
       "domain": "Embedded",
       "title": "Software Development Engineer II, Alexa Connectivity Devices",
@@ -996,6 +1002,24 @@
       "domain": "VLSI",
       "title": "Staff Engineer \u2013 Software Development",
       "url": "https://www.adzuna.in/details/5977327333?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Dark Bears",
+      "domain": "Software",
+      "title": "IOT Consultant",
+      "url": "https://www.adzuna.in/details/5963451851?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Broadcom",
+      "domain": "VLSI",
+      "title": "Staff Engineer - Software Development",
+      "url": "https://www.adzuna.in/details/5976863309?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "LSCC India",
+      "domain": "Embedded",
+      "title": "Sr Staff Firmware Engineer",
+      "url": "https://www.adzuna.in/details/5966081911?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Katomaran Technologies",
@@ -1194,12 +1218,6 @@
       "domain": "Embedded",
       "title": "Hardware Design Engineer - PCB/ CAD",
       "url": "https://www.adzuna.in/details/5963471328?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Microchip",
-      "domain": "Software",
-      "title": "Signal Integrity and Power Integrity Engineer",
-      "url": "https://www.adzuna.in/details/5945916323?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Intel",
@@ -1460,6 +1478,12 @@
       "url": "https://www.adzuna.in/details/5966107151?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Nestack Technologies",
+      "domain": "Software",
+      "title": "Internship Opportunity: Build Real-World Tech Skills With Us in Hyderabad",
+      "url": "https://www.adzuna.in/details/5967969924?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "Igloo",
       "domain": "Software",
       "title": "Full Stack Engineer",
@@ -1590,6 +1614,12 @@
       "domain": "Software",
       "title": "Full Stack Engineer",
       "url": "https://www.adzuna.in/details/5973107112?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Mako IT Lab Private Limited",
+      "domain": "Software",
+      "title": "Full-stack Engineer",
+      "url": "https://www.adzuna.in/details/5980745289?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Weekday AI",
@@ -1838,12 +1868,6 @@
       "url": "https://www.adzuna.in/details/5969239833?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Comscore",
-      "domain": "Software",
-      "title": "DevOps Engineer",
-      "url": "https://www.adzuna.in/details/5945912335?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Tark Innovation Private Limited",
       "domain": "Software",
       "title": "DevOps Engineer",
@@ -1926,6 +1950,12 @@
       "domain": "Software",
       "title": "Sr Devops Engineer",
       "url": "https://www.adzuna.in/details/5979874080?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Natwest Group",
+      "domain": "Software",
+      "title": "DevOps Engineer, VP",
+      "url": "https://www.adzuna.in/details/5977339403?utm_medium=api&utm_source=1f93aaf4"
     }
   ]
 }
