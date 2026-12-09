@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T02:23:38.662760",
+  "last_updated": "2026-12-09T16:13:39.441362",
   "users": {
     "adityaappikatla@gmail.com": {
       "approved": true,
@@ -23,7 +23,7 @@
       "company": "TE Connectivity",
       "domain": "Software",
       "title": "STAFF R&D/PRODUCT DVL ENGINEER",
-      "url": "https://www.adzuna.in/land/ad/5984345302?se=BMITcnfz8RGvVa4LAu3T8g&utm_medium=api&utm_source=1f93aaf4&v=C5CE79061E10C917F1839FD734AF316B40DEB17E"
+      "url": "https://www.adzuna.in/land/ad/5984345302?se=gMPvbOvz8RGPSL0yQdV1Bw&utm_medium=api&utm_source=1f93aaf4&v=C5CE79061E10C917F1839FD734AF316B40DEB17E"
     },
     {
       "company": "Anthriq",
@@ -108,6 +108,12 @@
       "domain": "VLSI",
       "title": "CPU Post-Silicon Validation Staff Engineer",
       "url": "https://www.adzuna.in/details/5977109810?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Qualcomm",
+      "domain": "VLSI",
+      "title": "Camera IP Design Verification Sr Engineer",
+      "url": "https://www.adzuna.in/details/5994548764?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "IBM",
@@ -204,12 +210,6 @@
       "domain": "VLSI",
       "title": "Engineer - ASIC Verification",
       "url": "https://www.adzuna.in/details/5984504969?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "NVIDIA",
-      "domain": "VLSI",
-      "title": "ASIC Verification Engineer",
-      "url": "https://www.adzuna.in/details/5959117801?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Broadcom",
@@ -414,12 +414,6 @@
       "domain": "Software",
       "title": "Design Engineer",
       "url": "https://www.adzuna.in/details/5989199675?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Kandou AI",
-      "domain": "Software",
-      "title": "Digital Design Engineers - 7 openings",
-      "url": "https://www.adzuna.in/details/5961887148?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Creeno Solutions Private Limited",
@@ -662,12 +656,6 @@
       "url": "https://www.adzuna.in/details/5978636198?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "proteanTecs",
-      "domain": "Software",
-      "title": "Application Engineer",
-      "url": "https://www.adzuna.in/details/5959118219?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Broadcom",
       "domain": "VLSI",
       "title": "IP DFT Verification Engineer",
@@ -848,16 +836,16 @@
       "url": "https://www.adzuna.in/details/5990725351?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Texas Instruments",
-      "domain": "Embedded",
-      "title": "Software Engineer - AIML",
-      "url": "https://www.adzuna.in/details/5978645208?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Emerson",
       "domain": "Embedded",
       "title": "Firmware Engineer",
       "url": "https://www.adzuna.in/details/5971873622?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Texas Instruments",
+      "domain": "Embedded",
+      "title": "Software Engineer - AIML",
+      "url": "https://www.adzuna.in/details/5978645208?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Kandou AI",
@@ -914,16 +902,10 @@
       "url": "https://www.adzuna.in/details/5994468220?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Qualcomm",
-      "domain": "Software",
-      "title": "CPU Design Verification Sr Engineer",
-      "url": "https://www.adzuna.in/details/5994468091?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "TE Connectivity",
       "domain": "Software",
       "title": "R&D/PRODUCT DVL ENGINEER II",
-      "url": "https://www.adzuna.in/land/ad/5984345031?se=vm1KgHfz8RGyAaKx-dOUaQ&utm_medium=api&utm_source=1f93aaf4&v=67760B3129AD1263B6B3168E825B3C60D03740E7"
+      "url": "https://www.adzuna.in/land/ad/5984345031?se=yhNqduvz8RGTTpDP9xA9xw&utm_medium=api&utm_source=1f93aaf4&v=67760B3129AD1263B6B3168E825B3C60D03740E7"
     },
     {
       "company": "Eaton Corporation",
@@ -978,12 +960,6 @@
       "domain": "Embedded",
       "title": "Sr Staff Firmware Engineer",
       "url": "https://www.adzuna.in/details/5966081911?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "TE Connectivity",
-      "domain": "Software",
-      "title": "SR SOFTWARE ENGINEER",
-      "url": "https://www.adzuna.in/details/5974801256?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "MyCareernet",
@@ -1067,13 +1043,19 @@
       "company": "TE Connectivity",
       "domain": "Software",
       "title": "SR R&D/PRODUCT DVL ENGINEER",
-      "url": "https://www.adzuna.in/land/ad/5984344947?se=wJBKg3fz8RGvVa4LAu3T8g&utm_medium=api&utm_source=1f93aaf4&v=40FDF5C80D715AC2570B2911106FBB0819ADC64A"
+      "url": "https://www.adzuna.in/land/ad/5984344947?se=yN_KeOvz8RGlIsxci8HGXA&utm_medium=api&utm_source=1f93aaf4&v=40FDF5C80D715AC2570B2911106FBB0819ADC64A"
     },
     {
       "company": "Dhruv Corporate HR Solutions",
       "domain": "Embedded",
       "title": "PCB Design Engineer",
       "url": "https://www.adzuna.in/details/5981934226?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Emerson",
+      "domain": "Embedded",
+      "title": "PCB Design Engineer",
+      "url": "https://www.adzuna.in/details/5995405863?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Microchip Technology Inc.",
@@ -1086,12 +1068,6 @@
       "domain": "Embedded",
       "title": "PCB Designer Engineer",
       "url": "https://www.adzuna.in/details/5983007330?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Emerson",
-      "domain": "Embedded",
-      "title": "PCB Design Engineer",
-      "url": "https://www.adzuna.in/details/5977346166?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Evolute Group",
@@ -1160,12 +1136,6 @@
       "url": "https://www.adzuna.in/details/5964475600?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Magna International",
-      "domain": "Software",
-      "title": "ECAD Engineer",
-      "url": "https://www.adzuna.in/details/5959117926?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Aimtron Electronics Pvt. Ltd.",
       "domain": "Embedded",
       "title": "Electronics / NPI - Engineer",
@@ -1184,16 +1154,16 @@
       "url": "https://www.adzuna.in/details/5972375566?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Weatherford",
-      "domain": "Embedded",
-      "title": "Electronics Design Engineer - Wireline",
-      "url": "https://www.adzuna.in/details/5979589042?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Arista Networks",
       "domain": "Embedded",
       "title": "ECAD Engineer",
       "url": "https://www.adzuna.in/details/5968068649?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Weatherford",
+      "domain": "Embedded",
+      "title": "Electronics Design Engineer - Wireline",
+      "url": "https://www.adzuna.in/details/5979589042?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "MM Staffing & Career Consultants",
@@ -1277,7 +1247,7 @@
       "company": "SupportYourApp",
       "domain": "Software",
       "title": "(Fluent English) L2 Backend Developer and Support Engineer (Remote)",
-      "url": "https://www.adzuna.in/details/5965874022?utm_medium=api&utm_source=1f93aaf4"
+      "url": "https://www.adzuna.in/details/5984617960?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Deccan AI",
@@ -1328,16 +1298,16 @@
       "url": "https://www.adzuna.in/details/5994894403?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "HP",
-      "domain": "Software",
-      "title": "Software Development Engineer- Frontend",
-      "url": "https://www.adzuna.in/details/5961872910?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Miratech",
       "domain": "Software",
       "title": "Full-Stack Engineer (React and Python)",
       "url": "https://www.adzuna.in/details/5983733829?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "HP",
+      "domain": "Software",
+      "title": "Software Development Engineer- Frontend",
+      "url": "https://www.adzuna.in/details/5961872910?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Ken Research",
@@ -1364,16 +1334,28 @@
       "url": "https://www.adzuna.in/details/5985679696?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Miratech",
+      "domain": "Software",
+      "title": "Full Stack Engineer (Go and React)",
+      "url": "https://www.adzuna.in/details/5993626748?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "Nestack Technologies",
       "domain": "Software",
       "title": "Internship Opportunity: Build Real-World Tech Skills With Us in Hyderabad",
       "url": "https://www.adzuna.in/details/5967969924?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Miratech",
+      "company": "Fabric",
       "domain": "Software",
-      "title": "Full Stack Engineer (Go and React)",
-      "url": "https://www.adzuna.in/details/5993626748?utm_medium=api&utm_source=1f93aaf4"
+      "title": "Fullstack Engineer",
+      "url": "https://www.adzuna.in/details/5994949150?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Nextgen Digital Solutions",
+      "domain": "Software",
+      "title": "Full Stack Intern",
+      "url": "https://www.adzuna.in/details/5972375081?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Bhanzu Bhanzu",
@@ -1502,6 +1484,12 @@
       "url": "https://www.adzuna.in/details/5986637655?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "VDart Software Services Pvt. Ltd.",
+      "domain": "Software",
+      "title": "DevOps Engineer",
+      "url": "https://www.adzuna.in/details/5994907372?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "h2o.ai",
       "domain": "Software",
       "title": "DevOps Engineer",
@@ -1512,6 +1500,12 @@
       "domain": "Software",
       "title": "DevOps Engineer",
       "url": "https://www.adzuna.in/details/5987389382?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "tsc",
+      "domain": "Software",
+      "title": "DevOps Engineer",
+      "url": "https://www.adzuna.in/details/5995981695?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "VY SYSTEMS PRIVATE LIMITED",
@@ -1542,6 +1536,12 @@
       "domain": "Software",
       "title": "DevOps Engineer",
       "url": "https://www.adzuna.in/details/5963441054?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Nestle",
+      "domain": "Software",
+      "title": "DevOps Engineer",
+      "url": "https://www.adzuna.in/details/5995667290?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Nemetschek SE2",
@@ -1694,12 +1694,6 @@
       "url": "https://www.adzuna.in/details/5981923642?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "ascendion",
-      "domain": "Software",
-      "title": "DevOps Engineer",
-      "url": "https://www.adzuna.in/details/5983007391?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "UnitedHealth Group",
       "domain": "Software",
       "title": "DevOps Engineer",
@@ -1718,10 +1712,10 @@
       "url": "https://www.adzuna.in/details/5963446738?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Citigroup",
+      "company": "ascendion",
       "domain": "Software",
       "title": "DevOps Engineer",
-      "url": "https://www.adzuna.in/details/5992086373?utm_medium=api&utm_source=1f93aaf4"
+      "url": "https://www.adzuna.in/details/5983007391?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Innova software Services Inc",
@@ -1746,12 +1740,6 @@
       "domain": "VLSI",
       "title": "FBS DevOps Engineer",
       "url": "https://www.adzuna.in/details/5970605362?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Globals",
-      "domain": "Software",
-      "title": "DevOps Engineer \u2013 Infrastructure",
-      "url": "https://www.adzuna.in/details/5970900930?utm_medium=api&utm_source=1f93aaf4"
     }
   ]
 }
