@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T18:13:26.842286",
+  "last_updated": "2026-12-19T21:57:47.361116",
   "users": {
     "adityaappikatla@gmail.com": {
       "approved": true,
@@ -1040,16 +1040,16 @@
       "url": "https://www.adzuna.in/details/5986176881?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Aarushi Infotech",
-      "domain": "VLSI",
-      "title": "Junior IT Support Engineer (L1)",
-      "url": "https://www.adzuna.in/details/5977807962?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "IBM",
       "domain": "Software",
       "title": "AIX TEST ENGINEER",
       "url": "https://www.adzuna.in/details/5998965620?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Aarushi Infotech",
+      "domain": "VLSI",
+      "title": "Junior IT Support Engineer (L1)",
+      "url": "https://www.adzuna.in/details/5977807962?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Nokia Global",
@@ -1256,12 +1256,6 @@
       "url": "https://www.adzuna.in/details/5984617960?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Kloudspot",
-      "domain": "Software",
-      "title": "Software Engineer / Graduate Engineer \u2013 Backend",
-      "url": "https://www.adzuna.in/details/6005304957?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Interpolitan Money",
       "domain": "Software",
       "title": "Frontend Developer - Hyd",
@@ -1334,10 +1328,10 @@
       "url": "https://www.adzuna.in/details/5999002424?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "99brightminds",
+      "company": "Zendesk",
       "domain": "Software",
-      "title": "Frontend Engineer (React / Next.js)",
-      "url": "https://www.adzuna.in/details/5974938801?utm_medium=api&utm_source=1f93aaf4"
+      "title": "Software Engineer II",
+      "url": "https://www.adzuna.in/details/6011427047?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Taylor and Francis",
