@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T17:10:20.786902",
+  "last_updated": "2026-12-20T21:21:05.591785",
   "users": {
     "adityaappikatla@gmail.com": {
       "approved": true,
@@ -152,6 +152,12 @@
       "url": "https://www.adzuna.in/details/5975007207?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Enphase Energy",
+      "domain": "VLSI",
+      "title": "Staff Engineer, ASIC CAD",
+      "url": "https://www.adzuna.in/details/6006949948?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "Cisco",
       "domain": "VLSI",
       "title": "ASIC Engineer",
@@ -234,6 +240,12 @@
       "domain": "VLSI",
       "title": "Staff ASIC Verification & Validation Engineer",
       "url": "https://www.adzuna.in/details/6009336102?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Synopsys Inc",
+      "domain": "VLSI",
+      "title": "Sr Staff ASIC Verification Engineer",
+      "url": "https://www.adzuna.in/details/6013130538?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "NVIDIA",
@@ -320,12 +332,6 @@
       "url": "https://www.adzuna.in/details/5991315104?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "SiFive",
-      "domain": "Software",
-      "title": "Staff CPU Design Verification Engineer",
-      "url": "https://www.adzuna.in/details/5988293299?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "LSCC India",
       "domain": "VLSI",
       "title": "RTL Design Engineer",
@@ -390,12 +396,6 @@
       "domain": "VLSI",
       "title": "DFT Design Engineer",
       "url": "https://www.adzuna.in/details/5981945435?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "TYLsemi",
-      "domain": "VLSI",
-      "title": "Staff Engineer -Physical Design",
-      "url": "https://www.adzuna.in/details/6009978917?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "LSCC India",
@@ -642,6 +642,12 @@
       "domain": "VLSI",
       "title": "Engineer Physical Design",
       "url": "https://www.adzuna.in/details/6008770834?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "TYLsemi",
+      "domain": "VLSI",
+      "title": "Staff Engineer -Physical Design",
+      "url": "https://www.adzuna.in/details/6009652287?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Broadcom",
@@ -920,6 +926,12 @@
       "url": "https://www.adzuna.in/details/6006957214?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Kyara Consulting",
+      "domain": "Embedded",
+      "title": "Embedded Systems Engineer",
+      "url": "https://www.adzuna.in/details/5973106270?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "Logitech",
       "domain": "Embedded",
       "title": "Firmware Engineer",
@@ -1156,14 +1168,14 @@
     {
       "company": "MTAB Technology Center P Ltd",
       "domain": "Software",
-      "title": "Web Designer Intern",
-      "url": "https://www.adzuna.in/details/6009872087?utm_medium=api&utm_source=1f93aaf4"
+      "title": "Creative Graphic Designer Intern",
+      "url": "https://www.adzuna.in/details/6009872096?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "MTAB Technology Center P Ltd",
       "domain": "Software",
-      "title": "Creative Graphic Designer Intern",
-      "url": "https://www.adzuna.in/details/6009872096?utm_medium=api&utm_source=1f93aaf4"
+      "title": "Web Designer Intern",
+      "url": "https://www.adzuna.in/details/6009872087?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Intel",
@@ -1310,6 +1322,12 @@
       "url": "https://www.adzuna.in/details/5974085288?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "GoKwik GoKwik",
+      "domain": "Software",
+      "title": "Software Development Engineer II (Frontend)",
+      "url": "https://www.adzuna.in/details/5996255028?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "Taylor and Francis",
       "domain": "Software",
       "title": "Full Stack Engineer",
@@ -1338,6 +1356,12 @@
       "domain": "Software",
       "title": "Full Stack Engineer",
       "url": "https://www.adzuna.in/details/5999317192?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Code Alphabet",
+      "domain": "Software",
+      "title": "Full Stack Engineer",
+      "url": "https://www.adzuna.in/details/6013130790?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Accenture",
