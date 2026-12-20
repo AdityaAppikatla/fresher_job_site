@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T05:59:14.676454",
+  "last_updated": "2026-12-20T11:58:14.084988",
   "users": {
     "adityaappikatla@gmail.com": {
       "approved": true,
@@ -728,12 +728,6 @@
       "url": "https://www.adzuna.in/details/5999912098?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "ThermoFisher Scientific",
-      "domain": "Software",
-      "title": "Process Engineer III - Electrical & Electronics",
-      "url": "https://www.adzuna.in/details/5987462748?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Altera Semiconductor",
       "domain": "VLSI",
       "title": "FPGA Development Tools Engineer",
@@ -980,12 +974,6 @@
       "url": "https://www.adzuna.in/details/6005801745?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "SanDisk",
-      "domain": "Software",
-      "title": "Staff Memory Systems Design Engineer",
-      "url": "https://www.adzuna.in/details/6009336103?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Microchip",
       "domain": "Embedded",
       "title": "Engineer II \u2013 Software (Device Driver Development)",
@@ -1134,6 +1122,12 @@
       "domain": "Embedded",
       "title": "Staff Hardware Development Engineer - Signal Integrity",
       "url": "https://www.adzuna.in/details/5991344405?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "TE Connectivity",
+      "domain": "Software",
+      "title": "STAFF R&D/PRODUCT DVL ENGINEER",
+      "url": "https://www.adzuna.in/details/5978014539?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Eaton Corporation",
@@ -1530,12 +1524,6 @@
       "domain": "Software",
       "title": "DevOps Engineer",
       "url": "https://www.adzuna.in/details/5978013169?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "NTT America, Inc.",
-      "domain": "Software",
-      "title": "DevOps Engineer",
-      "url": "https://www.adzuna.in/details/6002220366?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "LogicMonitor",
