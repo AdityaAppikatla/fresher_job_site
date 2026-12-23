@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T21:18:56.855136",
+  "last_updated": "2026-12-23T02:03:19.656652",
   "users": {
     "adityaappikatla@gmail.com": {
       "approved": true,
@@ -19,120 +19,6 @@
     }
   },
   "jobs": [
-    {
-      "company": "Anthriq",
-      "domain": "VLSI",
-      "title": "ASIC Design Engineer",
-      "url": "https://www.adzuna.in/details/5977808370?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Hewlett Packard Enterprise",
-      "domain": "VLSI",
-      "title": "ASIC Design Engineer",
-      "url": "https://www.adzuna.in/details/5975264010?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Cisco",
-      "domain": "VLSI",
-      "title": "ASIC Design verification Engineer",
-      "url": "https://www.adzuna.in/details/6002736013?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Meta",
-      "domain": "VLSI",
-      "title": "ASIC Engineer, Design",
-      "url": "https://www.adzuna.in/details/5989222585?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Cisco",
-      "domain": "VLSI",
-      "title": "ASIC Physical Design Engineer",
-      "url": "https://www.adzuna.in/details/5979865885?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Synopsys Inc",
-      "domain": "VLSI",
-      "title": "ASIC Digital Design, Engineer",
-      "url": "https://www.adzuna.in/details/5978298684?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Micron Technology",
-      "domain": "VLSI",
-      "title": "Staff Engineer, ASIC Physical Design",
-      "url": "https://www.adzuna.in/details/5995981353?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Micron",
-      "domain": "VLSI",
-      "title": "Staff Engineer, ASIC Physical Design",
-      "url": "https://www.adzuna.in/details/5996246066?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Micron Technology",
-      "domain": "VLSI",
-      "title": "Staff Engineer, ASIC Analog Design",
-      "url": "https://www.adzuna.in/details/6017140140?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Meta",
-      "domain": "VLSI",
-      "title": "ASIC Engineer, Physical Design",
-      "url": "https://www.adzuna.in/details/6000798080?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Meta",
-      "domain": "VLSI",
-      "title": "ASIC Engineer, Physical Design CAD",
-      "url": "https://www.adzuna.in/details/5997829868?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Qualcomm",
-      "domain": "VLSI",
-      "title": "Peripherals Design Verification - Staff Engineer",
-      "url": "https://www.adzuna.in/details/6009651920?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Cadence",
-      "domain": "Software",
-      "title": "Design Engineer II",
-      "url": "https://www.adzuna.in/details/6003674654?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Qualcomm",
-      "domain": "VLSI",
-      "title": "CPU Post-Silicon Validation Staff Engineer",
-      "url": "https://www.adzuna.in/details/5977109810?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Qualcomm",
-      "domain": "VLSI",
-      "title": "Staff Engineer- Power Engineer",
-      "url": "https://www.adzuna.in/details/6006341842?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Qualcomm",
-      "domain": "VLSI",
-      "title": "Video Design Verification - Sr Engineer",
-      "url": "https://www.adzuna.in/details/6003674551?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Capgemini Engineering",
-      "domain": "VLSI",
-      "title": "Electronics & Semiconductor Engineer",
-      "url": "https://www.adzuna.in/details/6005010962?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Qualcomm",
-      "domain": "VLSI",
-      "title": "RTL Implementation(Power)-Sr Engineer",
-      "url": "https://www.adzuna.in/details/6012337320?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Microchip",
-      "domain": "Software",
-      "title": "Technical Staff Design Engineer",
-      "url": "https://www.adzuna.in/details/5998153108?utm_medium=api&utm_source=1f93aaf4"
-    },
     {
       "company": "SanDisk",
       "domain": "VLSI",
@@ -230,10 +116,46 @@
       "url": "https://www.adzuna.in/details/6009336102?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Cisco",
+      "domain": "VLSI",
+      "title": "ASIC Design verification Engineer",
+      "url": "https://www.adzuna.in/details/6002736013?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Qualcomm",
+      "domain": "VLSI",
+      "title": "Peripherals Design Verification - Staff Engineer",
+      "url": "https://www.adzuna.in/details/6009651920?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Qualcomm",
+      "domain": "VLSI",
+      "title": "CPU Post-Silicon Validation Staff Engineer",
+      "url": "https://www.adzuna.in/details/5977109810?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "NVIDIA",
       "domain": "VLSI",
       "title": "GPU Full-Chip Verification Engineer",
       "url": "https://www.adzuna.in/details/6011424367?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Qualcomm",
+      "domain": "VLSI",
+      "title": "Staff Engineer- Power Engineer",
+      "url": "https://www.adzuna.in/details/6006341842?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Qualcomm",
+      "domain": "VLSI",
+      "title": "Video Design Verification - Sr Engineer",
+      "url": "https://www.adzuna.in/details/6003674551?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Qualcomm",
+      "domain": "VLSI",
+      "title": "RTL Implementation(Power)-Sr Engineer",
+      "url": "https://www.adzuna.in/details/6012337320?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Microchip",
@@ -246,6 +168,12 @@
       "domain": "VLSI",
       "title": "RTL Design Engineer",
       "url": "https://www.adzuna.in/details/5999662136?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Capgemini Engineering",
+      "domain": "VLSI",
+      "title": "Electronics & Semiconductor Engineer",
+      "url": "https://www.adzuna.in/details/6005010962?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Cisco",
@@ -282,6 +210,12 @@
       "domain": "VLSI",
       "title": "Processor and Security Subsystem Verification Engineer",
       "url": "https://www.adzuna.in/details/5986474011?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Synopsys Inc",
+      "domain": "VLSI",
+      "title": "ASIC Digital Design, Engineer",
+      "url": "https://www.adzuna.in/details/5978298684?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Micron Technology",
@@ -368,10 +302,22 @@
       "url": "https://www.adzuna.in/details/5978632728?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Microchip",
+      "domain": "Software",
+      "title": "Technical Staff Design Engineer",
+      "url": "https://www.adzuna.in/details/5998153108?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "Digantara",
       "domain": "VLSI",
       "title": "FPGA Engineer - II",
       "url": "https://www.adzuna.in/details/5986477898?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Meta",
+      "domain": "VLSI",
+      "title": "ASIC Engineer, Physical Design",
+      "url": "https://www.adzuna.in/details/6000798080?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Altera Semiconductor",
@@ -386,10 +332,22 @@
       "url": "https://www.adzuna.in/details/5979877964?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Meta",
+      "domain": "VLSI",
+      "title": "ASIC Engineer, Design",
+      "url": "https://www.adzuna.in/details/5989222585?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "IBM",
       "domain": "Software",
       "title": "Logic Design engineer",
       "url": "https://www.adzuna.in/details/6007657673?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Anthriq",
+      "domain": "VLSI",
+      "title": "ASIC Design Engineer",
+      "url": "https://www.adzuna.in/details/5977808370?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Microchip Technology Inc.",
@@ -650,6 +608,12 @@
       "url": "https://www.adzuna.in/details/5999910230?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Cisco",
+      "domain": "VLSI",
+      "title": "ASIC Physical Design Engineer",
+      "url": "https://www.adzuna.in/details/5979865885?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "Qualcomm",
       "domain": "VLSI",
       "title": "NPU Physical Design Engineer",
@@ -684,6 +648,24 @@
       "domain": "VLSI",
       "title": "Staff Engineer -Physical Design",
       "url": "https://www.adzuna.in/details/6009652287?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Meta",
+      "domain": "VLSI",
+      "title": "ASIC Engineer, Physical Design CAD",
+      "url": "https://www.adzuna.in/details/5997829868?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Micron Technology",
+      "domain": "VLSI",
+      "title": "Staff Engineer, ASIC Physical Design",
+      "url": "https://www.adzuna.in/details/5995981353?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Micron",
+      "domain": "VLSI",
+      "title": "Staff Engineer, ASIC Physical Design",
+      "url": "https://www.adzuna.in/details/5996246066?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Broadcom",
@@ -1202,6 +1184,18 @@
       "url": "https://www.adzuna.in/details/5978636828?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Magna International, Inc",
+      "domain": "Software",
+      "title": "Engineer Mechatronics",
+      "url": "https://www.adzuna.in/details/6012028004?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Digantara",
+      "domain": "Software",
+      "title": "EGSE Engineer II",
+      "url": "https://www.adzuna.in/details/5988300073?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "SPARK+ Academia",
       "domain": "Software",
       "title": "Backend Developer Intern",
@@ -1272,6 +1266,12 @@
       "domain": "Software",
       "title": "Software Development Engineer (Backend)",
       "url": "https://www.adzuna.in/details/5994548216?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "HighLevel",
+      "domain": "Software",
+      "title": "Software Development Engineer - Backend",
+      "url": "https://www.adzuna.in/details/5988265442?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Interpolitan Money",
@@ -1356,12 +1356,6 @@
       "domain": "Software",
       "title": "Software Development Engineer II (Frontend)",
       "url": "https://www.adzuna.in/details/5996255028?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "99brightminds",
-      "domain": "Software",
-      "title": "Frontend Engineer (React / Next.js)",
-      "url": "https://www.adzuna.in/details/5974938801?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Taylor and Francis",
@@ -1454,10 +1448,28 @@
       "url": "https://www.adzuna.in/details/5980745289?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "EXL",
+      "domain": "Software",
+      "title": "Full Stack Engineer",
+      "url": "https://www.adzuna.in/details/5979866090?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Capco",
+      "domain": "Software",
+      "title": "Full Stack Engineer",
+      "url": "https://www.adzuna.in/details/5986176946?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "tsc",
       "domain": "Software",
       "title": "DevOps Engineer",
       "url": "https://www.adzuna.in/details/5995788431?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Cognyte",
+      "domain": "Software",
+      "title": "Devops Engineer",
+      "url": "https://www.adzuna.in/details/6009588632?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Orion Innovation",
