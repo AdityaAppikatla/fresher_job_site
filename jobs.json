@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T05:19:47.069343",
+  "last_updated": "2026-12-26T12:43:26.931488",
   "users": {
     "adityaappikatla@gmail.com": {
       "approved": true,
@@ -494,16 +494,16 @@
       "url": "https://www.adzuna.in/details/6008611577?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Baker Hughes",
-      "domain": "VLSI",
-      "title": "Digital Technology Experienced Professional - Software Engineering",
-      "url": "https://www.adzuna.in/details/6019551281?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Zoid technologies Pvt. Ltd.",
       "domain": "VLSI",
       "title": "DSP & FPGA Engineer( RF Systems)",
       "url": "https://www.adzuna.in/details/6016553105?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Baker Hughes",
+      "domain": "VLSI",
+      "title": "Digital Technology Experienced Professional - Software Engineering",
+      "url": "https://www.adzuna.in/details/6019551281?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Texas Instruments",
@@ -1004,12 +1004,6 @@
       "url": "https://www.adzuna.in/details/5986460980?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Eaton Corporation",
-      "domain": "Embedded",
-      "title": "Engineer - Embedded",
-      "url": "https://www.adzuna.in/details/6009335104?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Qualcomm",
       "domain": "Embedded",
       "title": "Engineer Graphics SW kernel developer",
@@ -1038,6 +1032,12 @@
       "domain": "Embedded",
       "title": "Software Developer / Embedded Software Engineer - INTEGRITY RTOS",
       "url": "https://www.adzuna.in/details/6009872098?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "d-Matrix",
+      "domain": "Software",
+      "title": "Staff Systems and Platforms Software Engineer",
+      "url": "https://www.adzuna.in/details/6018607116?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Dhruv Corporate HR Solutions",
@@ -1274,12 +1274,6 @@
       "url": "https://www.adzuna.in/details/5994548216?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "ascendion",
-      "domain": "Software",
-      "title": "Java Backend Engineer",
-      "url": "https://www.adzuna.in/details/5983007544?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Interpolitan Money",
       "domain": "Software",
       "title": "Frontend Developer - Hyd",
@@ -1368,6 +1362,12 @@
       "domain": "Software",
       "title": "Software Engineer",
       "url": "https://www.adzuna.in/details/6017317241?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Virohan",
+      "domain": "Software",
+      "title": "Software Development Engineer-1",
+      "url": "https://www.adzuna.in/details/6017320045?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Pavago",
@@ -1523,7 +1523,7 @@
       "company": "IBM",
       "domain": "Software",
       "title": "DevOps Engineer",
-      "url": "https://www.adzuna.in/details/6007903659?utm_medium=api&utm_source=1f93aaf4"
+      "url": "https://www.adzuna.in/details/6009139470?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "JFrog",
@@ -1662,6 +1662,12 @@
       "domain": "Software",
       "title": "DevOps Engineer (Freelancer)",
       "url": "https://www.adzuna.in/details/6018554334?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "SoftClouds, LLC",
+      "domain": "Software",
+      "title": "Azure DevOps Engineer",
+      "url": "https://www.adzuna.in/details/5996474848?utm_medium=api&utm_source=1f93aaf4"
     }
   ]
 }
