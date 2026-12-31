@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T02:20:39.969316",
+  "last_updated": "2026-12-31T10:26:49.161925",
   "users": {
     "adityaappikatla@gmail.com": {
       "approved": true,
@@ -218,12 +218,6 @@
       "url": "https://www.adzuna.in/details/6024476821?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Microchip",
-      "domain": "Software",
-      "title": "Engineer II - CAD",
-      "url": "https://www.adzuna.in/details/5991336736?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "NVIDIA",
       "domain": "VLSI",
       "title": "ASIC Verification Engineer",
@@ -318,12 +312,6 @@
       "domain": "Software",
       "title": "Staff CPU Design Verification Engineer",
       "url": "https://www.adzuna.in/details/5988293299?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Synopsys Inc",
-      "domain": "Software",
-      "title": "Engineering Director - Subsystem Interoperability & AI-Driven Verification",
-      "url": "https://www.adzuna.in/details/5993356876?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "LSCC India",
@@ -728,6 +716,12 @@
       "url": "https://www.adzuna.in/details/5987835426?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "eDataBae",
+      "domain": "Software",
+      "title": "Engineering Subject Matter Expert (PhD) \u2013 AI Evaluation",
+      "url": "https://www.adzuna.in/details/6024139445?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "Marvell Technology",
       "domain": "VLSI",
       "title": "Staff, DFT Engineer",
@@ -956,12 +950,6 @@
       "url": "https://www.adzuna.in/details/5987835799?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "SanDisk",
-      "domain": "Software",
-      "title": "Staff Systems Design Engineer",
-      "url": "https://www.adzuna.in/details/6006007079?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Emerson",
       "domain": "Embedded",
       "title": "Firmware Development Engineer",
@@ -1148,6 +1136,12 @@
       "url": "https://www.adzuna.in/details/6017790470?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Zettamine Labs Private Limited",
+      "domain": "Embedded",
+      "title": "Hardware Design Engineer \u2013 PCB Expert",
+      "url": "https://www.adzuna.in/details/6026064158?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "RECEX",
       "domain": "Embedded",
       "title": "Urgent job opening for Engineer (Electronics)",
@@ -1194,6 +1188,12 @@
       "domain": "Embedded",
       "title": "PCB layout Engineer",
       "url": "https://www.adzuna.in/details/6009952620?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "TE Connectivity",
+      "domain": "Embedded",
+      "title": "SR MGR R&D/PRODUCT DVL ENGINEERING - PCB",
+      "url": "https://www.adzuna.in/details/6025234032?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Emerson",
@@ -1364,12 +1364,6 @@
       "url": "https://www.adzuna.in/details/5996263858?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Miratech",
-      "domain": "Software",
-      "title": "Full-Stack Engineer (React and Python)",
-      "url": "https://www.adzuna.in/details/6024934509?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Interpolitan Money",
       "domain": "Software",
       "title": "Frontend Developer - Hyd",
@@ -1382,10 +1376,22 @@
       "url": "https://www.adzuna.in/details/6020546278?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Miratech",
+      "domain": "Software",
+      "title": "Full-Stack Engineer (React and Python)",
+      "url": "https://www.adzuna.in/details/6024934509?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "Vegapay",
       "domain": "Software",
       "title": "Software Development Engineer - Frontend",
       "url": "https://www.adzuna.in/details/6021129033?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "HyrEzy Talent Solutions",
+      "domain": "VLSI",
+      "title": "Frontend Engineer - React and TypeScript",
+      "url": "https://www.adzuna.in/details/6026063432?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Sectona",
@@ -1436,16 +1442,16 @@
       "url": "https://www.adzuna.in/details/6024548452?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Fireblaze",
-      "domain": "Software",
-      "title": "Full Stack Development Intern",
-      "url": "https://www.adzuna.in/details/5986637645?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Clann Staffing",
       "domain": "Software",
       "title": "Full Stack Engineer (React.js  Spring Boot / Kotlin)",
       "url": "https://www.adzuna.in/details/5984403551?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Fireblaze",
+      "domain": "Software",
+      "title": "Full Stack Development Intern",
+      "url": "https://www.adzuna.in/details/5986637645?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Gainserv Infotech Pvt Ltd",
@@ -1530,12 +1536,6 @@
       "domain": "Software",
       "title": "Full Stack Engineer",
       "url": "https://www.adzuna.in/details/5991337131?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Accenture",
-      "domain": "Software",
-      "title": "LLM Full Stack Engineer",
-      "url": "https://www.adzuna.in/details/6001433779?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "tsc",
