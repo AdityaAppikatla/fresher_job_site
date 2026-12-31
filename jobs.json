@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T10:26:49.161925",
+  "last_updated": "2026-12-31T18:32:20.603383",
   "users": {
     "adityaappikatla@gmail.com": {
       "approved": true,
@@ -114,6 +114,12 @@
       "domain": "VLSI",
       "title": "Video Design Verification - Sr Engineer",
       "url": "https://www.adzuna.in/details/6003674551?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Qualcomm",
+      "domain": "VLSI",
+      "title": "NOC Design - Sr Engineer",
+      "url": "https://www.adzuna.in/details/6026519789?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Capgemini Engineering",
@@ -296,6 +302,12 @@
       "url": "https://www.adzuna.in/details/6009652164?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Broadcom",
+      "domain": "VLSI",
+      "title": "R&D Engineer IC Design",
+      "url": "https://www.adzuna.in/details/6026633090?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "SiFive",
       "domain": "Software",
       "title": "Staff Design Verification Engineer \u2013 Coherent Interconnect",
@@ -312,6 +324,12 @@
       "domain": "Software",
       "title": "Staff CPU Design Verification Engineer",
       "url": "https://www.adzuna.in/details/5988293299?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Synopsys Inc",
+      "domain": "Software",
+      "title": "Engineering Director - Subsystem Interoperability & AI-Driven Verification",
+      "url": "https://www.adzuna.in/details/5993356876?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "LSCC India",
@@ -342,12 +360,6 @@
       "domain": "VLSI",
       "title": "Staff Engineer - HBM RTL Design",
       "url": "https://www.adzuna.in/details/5998100939?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Qualcomm",
-      "domain": "VLSI",
-      "title": "RTL Design - Sr Staff Engineer",
-      "url": "https://www.adzuna.in/details/5984617596?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Altera Semiconductor",
@@ -596,12 +608,6 @@
       "url": "https://www.adzuna.in/details/5992562070?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "GlobalFoundries",
-      "domain": "Software",
-      "title": "Staff Design Verification Engineer SOC",
-      "url": "https://www.adzuna.in/details/6018590250?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Qualcomm",
       "domain": "Software",
       "title": "GPU AI Performance Engineer",
@@ -618,6 +624,12 @@
       "domain": "VLSI",
       "title": "ASIC Engineer, Implementation",
       "url": "https://www.adzuna.in/details/6008253533?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "GlobalFoundries",
+      "domain": "VLSI",
+      "title": "Sr Engineer Design",
+      "url": "https://www.adzuna.in/details/6020974970?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Broadcom",
@@ -800,12 +812,6 @@
       "url": "https://www.adzuna.in/details/6008253681?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "GlobalFoundries",
-      "domain": "VLSI",
-      "title": "Sr Engineer Design",
-      "url": "https://www.adzuna.in/details/6020974970?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Altera Semiconductor",
       "domain": "VLSI",
       "title": "FPGA Development Tools Engineer",
@@ -834,6 +840,12 @@
       "domain": "Software",
       "title": "Staff Hardware Development Engineer - High Speed Board Design",
       "url": "https://www.adzuna.in/details/5991316314?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Cybotrix Technologies Pvt Ltd",
+      "domain": "Embedded",
+      "title": "Embedded Firmware Engineer",
+      "url": "https://www.adzuna.in/details/6026543818?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "VY SYSTEMS PRIVATE LIMITED",
@@ -884,10 +896,22 @@
       "url": "https://www.adzuna.in/details/6006929482?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Paradise Placement Consultancy",
+      "domain": "VLSI",
+      "title": "R&D Engineer (C / C++)",
+      "url": "https://www.adzuna.in/details/6021983690?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "Honeywell",
       "domain": "Embedded",
       "title": "R&D Engr/Scientist II",
       "url": "https://www.adzuna.in/details/6001451452?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Apple",
+      "domain": "Embedded",
+      "title": "Cellular 5G /4G Physical Layer Firmware Engineer",
+      "url": "https://www.adzuna.in/details/6026635536?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Honeywell Technologies",
@@ -1082,22 +1106,16 @@
       "url": "https://www.adzuna.in/details/6017137704?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "NVIDIA",
-      "domain": "Software",
-      "title": "System Software Engineer - GPU Profiling Engineer",
-      "url": "https://www.adzuna.in/details/6008588303?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "GE Vernova",
-      "domain": "Embedded",
-      "title": "Embedded SW Quality Test Engineer",
-      "url": "https://www.adzuna.in/details/5998118499?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Qualcomm",
       "domain": "Software",
       "title": "CPU PostSi Validation Staff Engineer",
       "url": "https://www.adzuna.in/details/6017463644?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "NVIDIA",
+      "domain": "Software",
+      "title": "System Software Engineer \u2013 GPU and SoC Profiling",
+      "url": "https://www.adzuna.in/details/6008588303?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Alignity Solutions",
@@ -1110,6 +1128,18 @@
       "domain": "Software",
       "title": "Staff Systems and Platforms Software Engineer",
       "url": "https://www.adzuna.in/details/6018607116?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Qualcomm",
+      "domain": "Embedded",
+      "title": "Staff Linux Kernel Systems Engineer",
+      "url": "https://www.adzuna.in/details/6023578138?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Qualcomm",
+      "domain": "Embedded",
+      "title": "Windows drivers/ Stability -Staff Engineer",
+      "url": "https://www.adzuna.in/details/6023806010?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Emerson",
@@ -1172,16 +1202,16 @@
       "url": "https://www.adzuna.in/details/6007905337?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "US Tech Solutions",
-      "domain": "Software",
-      "title": "Signal Integrity Engineer  26-31546",
-      "url": "https://www.adzuna.in/details/6007905335?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "MEL Systems and Services Ltd",
       "domain": "Embedded",
       "title": "Electronics Design Intern",
       "url": "https://www.adzuna.in/details/5993599135?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "US Tech Solutions",
+      "domain": "Software",
+      "title": "Signal Integrity Engineer  26-31546",
+      "url": "https://www.adzuna.in/details/6007905335?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Intel",
@@ -1262,16 +1292,16 @@
       "url": "https://www.adzuna.in/details/5996258114?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Magna International, Inc",
-      "domain": "Software",
-      "title": "Electronics Engineer",
-      "url": "https://www.adzuna.in/details/6022573394?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "MTAB Technology Center P Ltd",
       "domain": "Software",
       "title": "Creative Graphic Designer Intern",
       "url": "https://www.adzuna.in/details/6024175792?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Magna International, Inc",
+      "domain": "Software",
+      "title": "Electronics Engineer",
+      "url": "https://www.adzuna.in/details/6022573394?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "SPARK+ Academia",
@@ -1322,12 +1352,6 @@
       "url": "https://www.adzuna.in/details/6017195128?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "SupportYourApp",
-      "domain": "Software",
-      "title": "(Fluent English) L2 Backend Developer and Support Engineer (Remote)",
-      "url": "https://www.adzuna.in/details/5984617960?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Kloudspot",
       "domain": "Software",
       "title": "Software Engineer / Graduate Engineer \u2013 Backend",
@@ -1358,10 +1382,22 @@
       "url": "https://www.adzuna.in/details/6017792105?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "TestHiring",
+      "domain": "Software",
+      "title": "Require a Frontend Engineer in Bangalore",
+      "url": "https://www.adzuna.in/details/6026573004?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "Fox",
       "domain": "Software",
       "title": "Software Development Engineer, Backend ( Search )",
       "url": "https://www.adzuna.in/details/5996263858?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Miratech",
+      "domain": "Software",
+      "title": "Full-Stack Engineer (React and Python)",
+      "url": "https://www.adzuna.in/details/6024934509?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Interpolitan Money",
@@ -1376,22 +1412,16 @@
       "url": "https://www.adzuna.in/details/6020546278?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Miratech",
-      "domain": "Software",
-      "title": "Full-Stack Engineer (React and Python)",
-      "url": "https://www.adzuna.in/details/6024934509?utm_medium=api&utm_source=1f93aaf4"
+      "company": "HyrEzy Talent Solutions",
+      "domain": "VLSI",
+      "title": "Frontend Engineer - React and TypeScript",
+      "url": "https://www.adzuna.in/details/6026063432?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Vegapay",
       "domain": "Software",
       "title": "Software Development Engineer - Frontend",
       "url": "https://www.adzuna.in/details/6021129033?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "HyrEzy Talent Solutions",
-      "domain": "VLSI",
-      "title": "Frontend Engineer - React and TypeScript",
-      "url": "https://www.adzuna.in/details/6026063432?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Sectona",
@@ -1430,22 +1460,16 @@
       "url": "https://www.adzuna.in/details/5999731554?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Virohan",
-      "domain": "Software",
-      "title": "Software Development Engineer-1",
-      "url": "https://www.adzuna.in/details/6017320045?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Weekday AI",
       "domain": "Software",
       "title": "Software Engineer I",
       "url": "https://www.adzuna.in/details/6024548452?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Clann Staffing",
+      "company": "Virohan",
       "domain": "Software",
-      "title": "Full Stack Engineer (React.js  Spring Boot / Kotlin)",
-      "url": "https://www.adzuna.in/details/5984403551?utm_medium=api&utm_source=1f93aaf4"
+      "title": "Software Development Engineer-1",
+      "url": "https://www.adzuna.in/details/6017320045?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Fireblaze",
@@ -1454,10 +1478,22 @@
       "url": "https://www.adzuna.in/details/5986637645?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Clann Staffing",
+      "domain": "Software",
+      "title": "Full Stack Engineer (React.js  Spring Boot / Kotlin)",
+      "url": "https://www.adzuna.in/details/5984403551?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "Gainserv Infotech Pvt Ltd",
       "domain": "Software",
       "title": "DevOps Engineer",
       "url": "https://www.adzuna.in/details/6024139291?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "StraitsX",
+      "domain": "Software",
+      "title": "Software Engineer Intern, Transaction Experience",
+      "url": "https://www.adzuna.in/details/6026530166?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Hitachi Solutions India",
@@ -1470,12 +1506,6 @@
       "domain": "Software",
       "title": "Frontend Engineer - Fintech",
       "url": "https://www.adzuna.in/details/5996271309?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "GE Vernova",
-      "domain": "Software",
-      "title": "Software Engineer",
-      "url": "https://www.adzuna.in/details/6017317241?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Pavago",
@@ -1602,6 +1632,12 @@
       "domain": "Software",
       "title": "DevOps Engineer",
       "url": "https://www.adzuna.in/details/5992553160?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Jobgether",
+      "domain": "Software",
+      "title": "DevOps Engineer",
+      "url": "https://www.adzuna.in/details/6026650532?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Cognizant",
@@ -1758,12 +1794,6 @@
       "domain": "Software",
       "title": "Azure DevOps Engineer",
       "url": "https://www.adzuna.in/details/5996474848?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "ascendion",
-      "domain": "Software",
-      "title": "Platform and DevOps Engineer",
-      "url": "https://www.adzuna.in/details/6021450331?utm_medium=api&utm_source=1f93aaf4"
     }
   ]
 }
