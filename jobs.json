@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T22:37:57.994632",
+  "last_updated": "2027-01-02T03:13:39.243425",
   "users": {
     "adityaappikatla@gmail.com": {
       "approved": true,
@@ -284,12 +284,6 @@
       "url": "https://www.adzuna.in/details/6011407698?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Broadcom",
-      "domain": "VLSI",
-      "title": "Processor and Security Subsystem Verification Engineer",
-      "url": "https://www.adzuna.in/details/5986474011?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Micron Technology",
       "domain": "Software",
       "title": "Sr/Staff/Principle/MTS Design Engineer",
@@ -318,6 +312,12 @@
       "domain": "Software",
       "title": "Staff CPU Design Verification Engineer",
       "url": "https://www.adzuna.in/details/5988293299?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Synopsys Inc",
+      "domain": "Software",
+      "title": "Engineering Director - Subsystem Interoperability & AI-Driven Verification",
+      "url": "https://www.adzuna.in/details/5993356876?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "LSCC India",
@@ -372,12 +372,6 @@
       "domain": "VLSI",
       "title": "Staff Silicon Logical Design Engineer - Timing Constraints",
       "url": "https://www.adzuna.in/details/6022093211?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Digantara",
-      "domain": "VLSI",
-      "title": "FPGA Engineer - II",
-      "url": "https://www.adzuna.in/details/5986477898?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Intel",
@@ -1094,12 +1088,6 @@
       "url": "https://www.adzuna.in/details/5999941023?utm_medium=api&utm_source=1f93aaf4"
     },
     {
-      "company": "Emerson",
-      "domain": "Software",
-      "title": "Staff Software Engineer",
-      "url": "https://www.adzuna.in/details/5986460980?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
       "company": "Qualcomm",
       "domain": "Embedded",
       "title": "Engineer Graphics SW kernel developer",
@@ -1155,6 +1143,12 @@
     },
     {
       "company": "Emerson",
+      "domain": "Software",
+      "title": "Staff Software Engineer",
+      "url": "https://www.adzuna.in/details/5989023544?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Emerson",
       "domain": "Embedded",
       "title": "PCB Design Engineer",
       "url": "https://www.adzuna.in/details/5995405863?utm_medium=api&utm_source=1f93aaf4"
@@ -1188,12 +1182,6 @@
       "domain": "Embedded",
       "title": "Urgent job opening for Engineer (Electronics)",
       "url": "https://www.adzuna.in/details/6018589549?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "PierSight",
-      "domain": "Embedded",
-      "title": "PCB Layout Engineer",
-      "url": "https://www.adzuna.in/details/5985719309?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Nasugroupcom",
@@ -1328,6 +1316,18 @@
       "url": "https://www.adzuna.in/details/6020022354?utm_medium=api&utm_source=1f93aaf4"
     },
     {
+      "company": "Digantara",
+      "domain": "Software",
+      "title": "EGSE Engineer II",
+      "url": "https://www.adzuna.in/details/5988300073?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
+      "company": "Nokia Global",
+      "domain": "Software",
+      "title": "Signal and Power Integrity Engineer",
+      "url": "https://www.adzuna.in/details/6025793993?utm_medium=api&utm_source=1f93aaf4"
+    },
+    {
       "company": "SPARK+ Academia",
       "domain": "Software",
       "title": "Backend Developer Intern",
@@ -1452,12 +1452,6 @@
       "domain": "VLSI",
       "title": "Devops Intern",
       "url": "https://www.adzuna.in/details/5996474849?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "Improving",
-      "domain": "Software",
-      "title": "Full Stack Engineer",
-      "url": "https://www.adzuna.in/details/5986253939?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Miratech",
@@ -1589,7 +1583,7 @@
       "company": "Cognyte",
       "domain": "Software",
       "title": "Devops Engineer",
-      "url": "https://www.adzuna.in/details/6009588632?utm_medium=api&utm_source=1f93aaf4"
+      "url": "https://www.adzuna.in/details/6004465973?utm_medium=api&utm_source=1f93aaf4"
     },
     {
       "company": "Lloyds Bank",
@@ -1818,12 +1812,6 @@
       "domain": "Software",
       "title": "Junior DevOps Engineer",
       "url": "https://www.adzuna.in/details/5997830209?utm_medium=api&utm_source=1f93aaf4"
-    },
-    {
-      "company": "insightsoftware",
-      "domain": "Software",
-      "title": "CloudOps/DevOps Engineer",
-      "url": "https://www.adzuna.in/details/5986481862?utm_medium=api&utm_source=1f93aaf4"
     }
   ]
 }
